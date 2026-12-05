@@ -24,12 +24,14 @@
     # Editors
     helix
     neovim
+    mousepad
     opencode
     zed-editor
 
     # Browsers
     brave
     firefox
+    ladybird
     vivaldi
     chromium
     tor-browser
